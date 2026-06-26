@@ -1,0 +1,1 @@
+Demonstrates ability to design and implement real-time infrastructure intelligence systems using streaming anomaly detection techniques.
